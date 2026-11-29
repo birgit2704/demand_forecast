@@ -98,7 +98,7 @@ Web-App & Visualisierung: Streamlit, Altair
 └── README.md
 ```
 
-⚙️ Lokale Einrichtung
+### Lokale Einrichtung
 Repository klonen:
 
 ```Bash
