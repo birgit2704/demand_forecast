@@ -1,5 +1,7 @@
 # 📈 Demand Forecasting Studio
 
+[Live App](https://bb-demand-forecasting.streamlit.app/)
+
 [🇬🇧 English](#english) | [🇩🇪 Deutsch](#deutsch)
 
 ---
